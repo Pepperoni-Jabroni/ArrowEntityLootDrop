@@ -2,9 +2,7 @@ package pepjebs.arrowentitylootdrop.config;
 
 import com.terraformersmc.modmenu.api.ConfigScreenFactory;
 import com.terraformersmc.modmenu.api.ModMenuApi;
-import me.shedaniel.autoconfig.AutoConfig;
-import me.shedaniel.autoconfig.gui.ConfigScreenProvider;
-import me.shedaniel.clothconfig2.gui.ClothConfigScreen;
+import me.shedaniel.autoconfig.AutoConfigClient;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
 
@@ -13,7 +11,7 @@ public class ArrowEntityLootDropModMenuApiImpl implements ModMenuApi {
 
     @Override
     public ConfigScreenFactory<?> getModConfigScreenFactory() {
-        return parent -> AutoConfig.getConfigScreen(ArrowEntityLootDropConfig.class, parent).get();
+        return parent -> AutoConfigClient.getConfigScreen(ArrowEntityLootDropConfig.class, parent).get();
     }
 
 }
